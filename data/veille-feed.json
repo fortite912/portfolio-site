@@ -1,6 +1,6 @@
 {
-  "collectedAt": "2026-11-30T17:15:31+00:00",
-  "lastAddedAt": "2026-11-30T17:15:31+00:00",
+  "collectedAt": "2026-12-02T00:08:00+00:00",
+  "lastAddedAt": "2026-12-02T00:08:00+00:00",
   "windowDays": 120,
   "sources": [
     {
@@ -32,7 +32,7 @@
       "since": "2026-09-23",
       "why": "Les avis officiels de l'État sur les failles : seuls ceux qui touchent mes sujets sont gardés.",
       "ok": true,
-      "lastItem": "2026-11-30T00:00:00+00:00"
+      "lastItem": "2026-12-01T00:00:00+00:00"
     },
     {
       "id": "itconnect",
@@ -46,7 +46,7 @@
       "since": "2026-09-23",
       "why": "Site français d'actualité et de tutoriels pour les administrateurs systèmes et réseaux.",
       "ok": true,
-      "lastItem": "2026-11-30T17:00:00+00:00"
+      "lastItem": "2026-12-01T19:56:00+00:00"
     },
     {
       "id": "zataz",
@@ -60,7 +60,7 @@
       "since": "2026-09-23",
       "why": "Actualité des piratages et des fuites de données, dont les vols de mots de passe.",
       "ok": true,
-      "lastItem": "2026-11-25T11:40:44+00:00"
+      "lastItem": "2026-11-30T19:43:35+00:00"
     },
     {
       "id": "cybermalveillance",
@@ -102,7 +102,7 @@
       "since": "2026-11-02",
       "why": "Analyses d'attaques réelles contre les comptes des entreprises.",
       "ok": true,
-      "lastItem": "2026-11-29T18:15:41+00:00"
+      "lastItem": "2026-12-01T17:00:00+00:00"
     },
     {
       "id": "itsm-tools",
@@ -116,7 +116,7 @@
       "since": "2026-11-02",
       "why": "Site spécialisé dans le support informatique, qui publie souvent sur l'IA au service d'assistance.",
       "ok": true,
-      "lastItem": "2026-11-30T13:59:55+00:00"
+      "lastItem": "2026-12-01T12:58:01+00:00"
     },
     {
       "id": "spiceworks-ia",
@@ -130,7 +130,7 @@
       "since": "2026-11-02",
       "why": "Forum de techniciens : comment ils utilisent l'IA dans leur travail de tous les jours.",
       "ok": true,
-      "lastItem": "2026-11-30T16:55:30+00:00"
+      "lastItem": "2026-12-01T17:41:33+00:00"
     },
     {
       "id": "glpi",
@@ -347,6 +347,48 @@
     }
   },
   "items": [
+    {
+      "id": "ee4e8795e795",
+      "title": "Fin du SMS et des questions secrètes dans Entra ID : comment préparer le SSPR avant 2027 ?",
+      "link": "https://www.it-connect.fr/entra-id-fin-sms-questions-securite-sspr/",
+      "source": "IT Connect",
+      "sourceId": "itconnect",
+      "kind": "Blog technique",
+      "date": "2026-12-01T13:40:02+00:00",
+      "themes": [
+        "acces"
+      ],
+      "excerpt": "Microsoft retire le SMS et les questions de sécurité d'Entra ID en 2027, et une passkey ne suffit pas pour le SSPR. Voici comment préparer vos utilisateurs. Le post Fin du SMS et des questions secrètes dans Entra ID :…",
+      "text": "Microsoft retire le SMS et les questions de sécurité d'Entra ID en 2027, et une passkey ne suffit pas pour le SSPR. Voici comment préparer vos utilisateurs. Le post Fin du SMS et des questions secrètes dans Entra ID : comment préparer le SSPR avant 2027 ? a été publié sur IT-Connect ."
+    },
+    {
+      "id": "0191f608a59c",
+      "title": "Google Authenticator : la version 5.2.2 plante sur iOS 27, Google a publié un correctif",
+      "link": "https://www.it-connect.fr/google-authenticator-ios-27-plantage-version-5-2-3/",
+      "source": "IT Connect",
+      "sourceId": "itconnect",
+      "kind": "Blog technique",
+      "date": "2026-12-01T12:25:27+00:00",
+      "themes": [
+        "acces"
+      ],
+      "excerpt": "Sur iOS 27, Google Authenticator 5.2.2 plante au lancement et bloque l'accès aux codes de double authentification. La version 5.2.3 corrige le bug. Le post Google Authenticator : la version 5.2.2 plante sur iOS 27,…",
+      "text": "Sur iOS 27, Google Authenticator 5.2.2 plante au lancement et bloque l'accès aux codes de double authentification. La version 5.2.3 corrige le bug. Le post Google Authenticator : la version 5.2.2 plante sur iOS 27, Google a publié un correctif a été publié sur IT-Connect ."
+    },
+    {
+      "id": "dc505cdccab3",
+      "title": "Identité numérique : l’atelier ZATAZ avec 3 600 élèves",
+      "link": "https://www.zataz.com/identite-numerique-latelier-zataz-avec-3-600-eleves/",
+      "source": "Zataz",
+      "sourceId": "zataz",
+      "kind": "Actualité cyber",
+      "date": "2026-11-30T17:39:36+00:00",
+      "themes": [
+        "acces"
+      ],
+      "excerpt": "Un cadeau dans un jeu vidéo, une vidéo virale, un compte piraté. Avec plus de 3 600 élèves, ZATAZ a travaillé sur les décisions qui changent la suite. Du 14 septembre au 27 novembre 2026, j’ai rencontré un peu plus de…",
+      "text": "Un cadeau dans un jeu vidéo, une vidéo virale, un compte piraté. Avec plus de 3 600 élèves, ZATAZ a travaillé sur les décisions qui changent la suite. Du 14 septembre au 27 novembre 2026, j’ai rencontré un peu plus de 3 600 élèves de 11 à 17 ans dans plusieurs dizaines de collèges et […]"
+    },
     {
       "id": "f73d5f5c28f2",
       "title": "Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque",
