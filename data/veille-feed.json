@@ -1,6 +1,6 @@
 {
-  "collectedAt": "2026-12-02T00:08:00+00:00",
-  "lastAddedAt": "2026-12-02T00:08:00+00:00",
+  "collectedAt": "2026-12-03T05:25:01+00:00",
+  "lastAddedAt": "2026-12-03T05:25:01+00:00",
   "windowDays": 120,
   "sources": [
     {
@@ -18,7 +18,7 @@
         "alerte"
       ],
       "ok": true,
-      "lastItem": "2026-11-18T00:00:00+00:00"
+      "lastItem": "2026-12-02T00:00:00+00:00"
     },
     {
       "id": "certfr-avis",
@@ -32,7 +32,7 @@
       "since": "2026-09-23",
       "why": "Les avis officiels de l'État sur les failles : seuls ceux qui touchent mes sujets sont gardés.",
       "ok": true,
-      "lastItem": "2026-12-01T00:00:00+00:00"
+      "lastItem": "2026-12-02T00:00:00+00:00"
     },
     {
       "id": "itconnect",
@@ -46,7 +46,7 @@
       "since": "2026-09-23",
       "why": "Site français d'actualité et de tutoriels pour les administrateurs systèmes et réseaux.",
       "ok": true,
-      "lastItem": "2026-12-01T19:56:00+00:00"
+      "lastItem": "2026-12-02T20:27:58+00:00"
     },
     {
       "id": "zataz",
@@ -60,7 +60,7 @@
       "since": "2026-09-23",
       "why": "Actualité des piratages et des fuites de données, dont les vols de mots de passe.",
       "ok": true,
-      "lastItem": "2026-11-30T19:43:35+00:00"
+      "lastItem": "2026-12-02T21:23:06+00:00"
     },
     {
       "id": "cybermalveillance",
@@ -88,7 +88,7 @@
       "since": "2026-11-02",
       "why": "Les nouveautés de Microsoft sur la connexion des utilisateurs et la double authentification.",
       "ok": true,
-      "lastItem": "2026-11-24T20:09:19+00:00"
+      "lastItem": "2026-12-01T01:02:59+00:00"
     },
     {
       "id": "ms-security",
@@ -102,7 +102,7 @@
       "since": "2026-11-02",
       "why": "Analyses d'attaques réelles contre les comptes des entreprises.",
       "ok": true,
-      "lastItem": "2026-12-01T17:00:00+00:00"
+      "lastItem": "2026-12-03T02:34:26+00:00"
     },
     {
       "id": "itsm-tools",
@@ -116,7 +116,7 @@
       "since": "2026-11-02",
       "why": "Site spécialisé dans le support informatique, qui publie souvent sur l'IA au service d'assistance.",
       "ok": true,
-      "lastItem": "2026-12-01T12:58:01+00:00"
+      "lastItem": "2026-12-02T09:41:40+00:00"
     },
     {
       "id": "spiceworks-ia",
@@ -147,7 +147,7 @@
         "outils"
       ],
       "ok": true,
-      "lastItem": "2026-11-12T08:35:07+00:00"
+      "lastItem": "2026-12-02T10:55:34+00:00"
     },
     {
       "id": "request-tracker",
@@ -348,6 +348,76 @@
   },
   "items": [
     {
+      "id": "9d02284c7b06",
+      "title": "GLPI 12.0.3",
+      "link": "https://github.com/glpi-project/glpi/releases/tag/12.0.3",
+      "source": "GLPI",
+      "sourceId": "glpi",
+      "kind": "Versions",
+      "date": "2026-12-02T10:55:34+00:00",
+      "themes": [
+        "outils"
+      ],
+      "excerpt": "This is a security release, upgrading is recommended You will find below the list of security issues fixed in this bugfixes version: [SECURITY - High] Unauthenticated access to inventory agent credentials [SECURITY -…",
+      "text": "This is a security release, upgrading is recommended You will find below the list of security issues fixed in this bugfixes version: [SECURITY - High] Unauthenticated access to inventory agent credentials [SECURITY - High] User creation beyond the creator's entities [SECURITY - High] Unauthorized document access through the ticket creation form [SECURITY - High] Privilege escalation via user preferences [SECURITY - High] Unchecked default profile in user creation allows privilege escalation The full changelog is available for more details. We would like to thank all people who contributed to this new version and all those who contributes regularly to the GLPI project! Regards."
+    },
+    {
+      "id": "f65e2ad315fe",
+      "title": "GLPI 11.0.14",
+      "link": "https://github.com/glpi-project/glpi/releases/tag/11.0.14",
+      "source": "GLPI",
+      "sourceId": "glpi",
+      "kind": "Versions",
+      "date": "2026-12-02T10:55:25+00:00",
+      "themes": [
+        "outils"
+      ],
+      "excerpt": "This is a security release, upgrading is recommended You will find below the list of security issues fixed in this bugfixes version: [SECURITY - High] Unauthenticated access to inventory agent credentials [SECURITY -…",
+      "text": "This is a security release, upgrading is recommended You will find below the list of security issues fixed in this bugfixes version: [SECURITY - High] Unauthenticated access to inventory agent credentials [SECURITY - High] User creation beyond the creator's entities [SECURITY - High] Unauthorized document access through the ticket creation form [SECURITY - High] Privilege escalation via user preferences [SECURITY - High] Unchecked default profile in user creation allows privilege escalation The full changelog is available for more details. We would like to thank all people who contributed to this new version and all those who contributes regularly to the GLPI project! Regards."
+    },
+    {
+      "id": "085b833f1c0c",
+      "title": "Beyond Ticket Deflection: Rethinking How We Measure AI in ITSM",
+      "link": "https://itsm.tools/beyond-ticket-deflection-rethinking-how-we-measure-ai-in-itsm/",
+      "source": "ITSM.tools",
+      "sourceId": "itsm-tools",
+      "kind": "Blog spécialisé",
+      "date": "2026-12-02T09:41:40+00:00",
+      "themes": [
+        "ia-support"
+      ],
+      "excerpt": "An AI agent can deflect thousands of tickets while employees keep hitting the same technical problems. Oli Giordimaina argues deflection shows how much work AI handled, not how much it removed, and sets out how to…",
+      "text": "An AI agent can deflect thousands of tickets while employees keep hitting the same technical problems. Oli Giordimaina argues deflection shows how much work AI handled, not how much it removed, and sets out how to measure AI in ITSM instead: hidden disruption, recurring issues eliminated, whether fixes last, work shifted between support tiers, and the evidence behind each diagnosis."
+    },
+    {
+      "id": "84092ebddb44",
+      "title": "WAPT 2.7 : du ProxyCache à la prise en charge du RBAC, découvrez les nouveautés",
+      "link": "https://www.it-connect.fr/wapt-2-7-nouveautes-rbac-entra-id-proxycache/",
+      "source": "IT Connect",
+      "sourceId": "itconnect",
+      "kind": "Blog technique",
+      "date": "2026-12-02T08:00:00+00:00",
+      "themes": [
+        "acces"
+      ],
+      "excerpt": "Tranquil IT a publié WAPT 2.7 : console revue, rôles RBAC, connexion Entra ID et ProxyCache. Voici l'essentiel à savoir à propos de ces nouveautés. Le post WAPT 2.7 : du ProxyCache à la prise en charge du RBAC,…",
+      "text": "Tranquil IT a publié WAPT 2.7 : console revue, rôles RBAC, connexion Entra ID et ProxyCache. Voici l'essentiel à savoir à propos de ces nouveautés. Le post WAPT 2.7 : du ProxyCache à la prise en charge du RBAC, découvrez les nouveautés a été publié sur IT-Connect ."
+    },
+    {
+      "id": "75a658ac301e",
+      "title": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
+      "source": "CERT-FR",
+      "sourceId": "certfr-alertes",
+      "kind": "Alertes",
+      "date": "2026-12-02T00:00:00+00:00",
+      "themes": [
+        "alerte"
+      ],
+      "excerpt": "Le 16 novembre 2026, Mitel a publié un avis de sécurité concernant cinq vulnérabilités affectant le composant *Audio, Web and Video Conferencing* de MiCollab. La vulnérabilité CVE-2026-133275 permet à un attaquant non…",
+      "text": "Le 16 novembre 2026, Mitel a publié un avis de sécurité concernant cinq vulnérabilités affectant le composant *Audio, Web and Video Conferencing* de MiCollab. La vulnérabilité CVE-2026-133275 permet à un attaquant non authentifié de téléverser arbitrairement des fichiers sur l'équipement. La..."
+    },
+    {
       "id": "ee4e8795e795",
       "title": "Fin du SMS et des questions secrètes dans Entra ID : comment préparer le SSPR avant 2027 ?",
       "link": "https://www.it-connect.fr/entra-id-fin-sms-questions-securite-sspr/",
@@ -374,6 +444,20 @@
       ],
       "excerpt": "Sur iOS 27, Google Authenticator 5.2.2 plante au lancement et bloque l'accès aux codes de double authentification. La version 5.2.3 corrige le bug. Le post Google Authenticator : la version 5.2.2 plante sur iOS 27,…",
       "text": "Sur iOS 27, Google Authenticator 5.2.2 plante au lancement et bloque l'accès aux codes de double authentification. La version 5.2.3 corrige le bug. Le post Google Authenticator : la version 5.2.2 plante sur iOS 27, Google a publié un correctif a été publié sur IT-Connect ."
+    },
+    {
+      "id": "1772298441b5",
+      "title": "Ask the Microsoft Entra experts anything, live on December 2",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/ask-the-microsoft-entra-experts-anything-live-on-december-2/ba-p/4576043",
+      "source": "Microsoft Entra",
+      "sourceId": "ms-entra",
+      "kind": "Blog éditeur",
+      "date": "2026-12-01T01:02:59+00:00",
+      "themes": [
+        "acces"
+      ],
+      "excerpt": "Microsoft Ignite 2026 brought a wave of news for Microsoft Entra , from new ways to secure AI agents to new tools for managing access at scale. Now it's your turn to ask the people who build it. On Wednesday, December…",
+      "text": "Microsoft Ignite 2026 brought a wave of news for Microsoft Entra , from new ways to secure AI agents to new tools for managing access at scale. Now it's your turn to ask the people who build it. On Wednesday, December 2, Yina Arenas, Chief Product Officer for Microsoft Identity and Network Access, joins a panel of Microsoft Entra product and engineering experts for a live Ask Microsoft Anything (AMA). Post your questions and add the event to your calendar at https://aka.ms/EntraAMA Post your questions today, then watch the AMA on December 2 When: Wednesday, December 2, 2026, 11:00 AM–12:00 PM PT Where: Livestream on the Microsoft Tech Community Add to calendar: aka.ms/EntraAMA How to ask a question: Sign in to the Microsoft Tech Community (or create an account) and post your question as a comment on the event page . Post early to get your question in the queue! Can't join live? The recording will be available on demand at aka.ms/EntraAMA as soon as the livestream ends. Meet the experts: Microsoft Entra AMA panelists Yina Arenas Chief Product Officer Yina Arenas | LinkedIn Ankur Patel Partner Group Product Manager Ankur Patel | LinkedIn Ngozi Nwoko Director, Product Marketing Ngozi Nwoko | LinkedIn Ehud Itshaki Principal Product Manager Ehud Itshaki | LinkedIn Yair Tor Partner Product Manager Yair Tor | LinkedIn Nichole Peterson Panel Host / Senior PMM Nichole Peterson | LinkedIn See the roadmap in action: Replay the Ignite 2026 Microsoft Entra sessions AI is changing…"
     },
     {
       "id": "dc505cdccab3",
@@ -515,20 +599,6 @@
       ],
       "excerpt": "Today, Rose de Fremery covers two essential topics. First: garbage in, AI out . AI help desks are only as good as the documentation and ticket notes behind them, so audit your knowledge base, update outdated articles,…",
       "text": "Today, Rose de Fremery covers two essential topics. First: garbage in, AI out . AI help desks are only as good as the documentation and ticket notes behind them, so audit your knowledge base, update outdated articles, and capture what your team knows before paying for an AI upgrade. Her second piece looks at Atlassian’s cloud push . With Data Center products set to sunset by March 2029, IT teams must choose whether to migrate, switch vendors, or keep relying on manual patches. That’s all for today. Tomorrow, we’ll have a cloud(y) day: Priya Singh explores hybrid cloud architecture, followed by Shelby Green on the hidden costs of multi-cloud systems. 8 posts - 5 participants Read full topic"
-    },
-    {
-      "id": "1772298441b5",
-      "title": "Ask the Microsoft Entra experts anything, live on December 2",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/ask-the-microsoft-entra-experts-anything-live-on-december-2/ba-p/4576043",
-      "source": "Microsoft Entra",
-      "sourceId": "ms-entra",
-      "kind": "Blog éditeur",
-      "date": "2026-11-24T20:09:19+00:00",
-      "themes": [
-        "acces"
-      ],
-      "excerpt": "Microsoft Ignite 2026 brought a wave of news for Microsoft Entra , from new ways to secure AI agents to new tools for managing access at scale. Now it's your turn to ask the people who build it. On Tuesday, December 2,…",
-      "text": "Microsoft Ignite 2026 brought a wave of news for Microsoft Entra , from new ways to secure AI agents to new tools for managing access at scale. Now it's your turn to ask the people who build it. On Tuesday, December 2, Yina Arenas, Chief Product Officer for Microsoft Identity and Network Access, joins a panel of Microsoft Entra product and engineering experts for a live Ask Microsoft Anything (AMA). Post your questions and add the event to your calendar at https://aka.ms/EntraAMA Post your questions today, then watch the AMA on December 2 When: Tuesday, December 2, 2026, 11:00 AM–12:00 PM PT Where: Livestream on the Microsoft Tech Community Add to calendar: aka.ms/EntraAMA How to ask a question: Sign in to the Microsoft Tech Community (or create an account) and post your question as a comment on the event page . Post early to get your question in the queue! Can't join live? The recording will be available on demand at aka.ms/EntraAMA as soon as the livestream ends. Meet the experts: Microsoft Entra AMA panelists Yina Arenas Chief Product Officer Yina Arenas | LinkedIn Ankur Patel Partner Group Product Manager Ankur Patel | LinkedIn Ngozi Nwoko Director, Secure AI Ngozi Nwoko | LinkedIn Ehud Itshaki Principal Product Manager Ehud Itshaki | LinkedIn Yair Tor Partner Product Manager Yair Tor | LinkedIn Nichole Peterson Panel Host / Senior PMM Nichole Peterson | LinkedIn See the roadmap in action: Replay the Ignite 2026 Microsoft Entra sessions AI is changing access. See how…"
     },
     {
       "id": "2aa97911f22a",
