@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-05T14:36:31+00:00",
+  "collectedAt": "2026-12-06T14:36:29+00:00",
   "lastAddedAt": "2026-12-05T14:36:31+00:00",
   "windowDays": 120,
   "sources": [
@@ -88,7 +88,7 @@
       "since": "2026-11-02",
       "why": "Les nouveautés de Microsoft sur la connexion des utilisateurs et la double authentification.",
       "ok": true,
-      "lastItem": "2026-12-03T21:06:16+00:00"
+      "lastItem": "2026-12-04T20:49:59+00:00"
     },
     {
       "id": "ms-security",
@@ -348,6 +348,20 @@
   },
   "items": [
     {
+      "id": "a64b39f38b98",
+      "title": "What's new in Microsoft Entra: December 2026",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-december-2026/ba-p/4556459",
+      "source": "Microsoft Entra",
+      "sourceId": "ms-entra",
+      "kind": "Blog éditeur",
+      "date": "2026-12-04T20:49:59+00:00",
+      "themes": [
+        "acces"
+      ],
+      "excerpt": "Coming out of Microsoft Ignite, one thing is clear to me: identity and access are entering a new chapter. We need to keep strengthening the identity foundations organizations depend on today, while preparing for a…",
+      "text": "Coming out of Microsoft Ignite, one thing is clear to me: identity and access are entering a new chapter. We need to keep strengthening the identity foundations organizations depend on today, while preparing for a world where people and AI agents increasingly work alongside each other and act on behalf of the business. I’ve been spending a lot of my time on this as we shape Microsoft’s approach to Secure AI. Agents don’t just sign in. They reason, act, use tools and data, and execute work. As they become more capable, we need to give every agent an identity, govern what it can access and do, and adapt those protections as the agent, its context, and its risk change. At the same time, the fundamentals matter more than ever: phishing-resistant authentication, least privilege, resilient identity infrastructure, and simpler governance. You can see both sides of that journey in this month’s updates. I’ve organized them around the four outcomes we covered in our Ignite session ( AI is changing access. See how Microsoft Entra helps you stay ahead. ): maintaining a strong identity foundation, securing access for any identity to any resource, reducing cost and complexity, and enabling AI for your organization. Jump to the outcome that matters most to you, or read on for the full roundup. Maintain a strong identity foundation A strong identity foundation has to be resilient by design. This month, we’re strengthening recovery, reducing standing privilege, using AI to proactively close…"
+    },
+    {
       "id": "5f53ee8ec6f1",
       "title": "Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027",
       "link": "https://www.it-connect.fr/chrome-certificats-tls-autorites-certification-p-256/",
@@ -360,21 +374,6 @@
       ],
       "excerpt": "Dès le 15 mars 2027, Chrome ne fera plus confiance aux certificats TLS émis par une autorité de certification en P-256. Voici comment vérifier vos sites. Le post Certificats TLS : Chrome ne fera plus confiance aux…",
       "text": "Dès le 15 mars 2027, Chrome ne fera plus confiance aux certificats TLS émis par une autorité de certification en P-256. Voici comment vérifier vos sites. Le post Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027 a été publié sur IT-Connect ."
-    },
-    {
-      "id": "a64b39f38b98",
-      "title": "What's new in Microsoft Entra: December 2026",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-december-2026/ba-p/4556459",
-      "source": "Microsoft Entra",
-      "sourceId": "ms-entra",
-      "kind": "Blog éditeur",
-      "date": "2026-12-03T21:06:16+00:00",
-      "themes": [
-        "ia-support",
-        "acces"
-      ],
-      "excerpt": "Microsoft Ignite gave us an opportunity to share the work we’re doing for you across Microsoft Entra, including capabilities that strengthen the identity foundations you depend on today and extend those protections to…",
-      "text": "Microsoft Ignite gave us an opportunity to share the work we’re doing for you across Microsoft Entra, including capabilities that strengthen the identity foundations you depend on today and extend those protections to AI agents. Now it’s all about putting those capabilities to work. Whether you’re strengthening your authentication posture, reducing standing privileges or establishing controls for agents, our focus is on giving you more effective ways to manage access across your environment. This month’s updates bring together many of the capabilities we announced at Ignite, along with other releases from November and a few from late October that weren’t covered last month. You can see several of them in action in the replay of our Entra breakout session: AI is changing access. See how Microsoft Entra helps you stay ahead. Below, the capability updates are grouped by: Reduce identity risk with AI agents : Preview exciting new identity security capabilities in Microsoft Perception Maintain a strong identity foundation : Learn what's new in Microsoft Entra ID P1, P2, plus Tenant Governance and Backup & Recovery Secure access for any identity to any resource : Protect human and agent identities and ensure least privilege access to apps and resources. Reduce cost and complexity : Discover ways to save time, automate, and integrate across other security tools. Enable AI for your organization : Scale AI with confidence with observability, governance, and security for agent…"
     },
     {
       "id": "fb1c80106c8d",
