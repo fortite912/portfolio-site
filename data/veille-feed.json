@@ -1,6 +1,6 @@
 {
-  "collectedAt": "2026-12-06T14:36:29+00:00",
-  "lastAddedAt": "2026-12-05T14:36:31+00:00",
+  "collectedAt": "2026-12-07T17:23:40+00:00",
+  "lastAddedAt": "2026-12-07T17:23:40+00:00",
   "windowDays": 120,
   "sources": [
     {
@@ -18,7 +18,7 @@
         "alerte"
       ],
       "ok": true,
-      "lastItem": "2026-12-02T00:00:00+00:00"
+      "lastItem": "2026-12-07T00:00:00+00:00"
     },
     {
       "id": "certfr-avis",
@@ -32,7 +32,7 @@
       "since": "2026-09-23",
       "why": "Les avis officiels de l'État sur les failles : seuls ceux qui touchent mes sujets sont gardés.",
       "ok": true,
-      "lastItem": "2026-12-04T00:00:00+00:00"
+      "lastItem": "2026-12-07T00:00:00+00:00"
     },
     {
       "id": "itconnect",
@@ -46,7 +46,7 @@
       "since": "2026-09-23",
       "why": "Site français d'actualité et de tutoriels pour les administrateurs systèmes et réseaux.",
       "ok": true,
-      "lastItem": "2026-12-05T07:00:00+00:00"
+      "lastItem": "2026-12-07T17:00:00+00:00"
     },
     {
       "id": "zataz",
@@ -60,7 +60,7 @@
       "since": "2026-09-23",
       "why": "Actualité des piratages et des fuites de données, dont les vols de mots de passe.",
       "ok": true,
-      "lastItem": "2026-12-05T12:28:06+00:00"
+      "lastItem": "2026-12-07T13:27:23+00:00"
     },
     {
       "id": "cybermalveillance",
@@ -116,7 +116,7 @@
       "since": "2026-11-02",
       "why": "Site spécialisé dans le support informatique, qui publie souvent sur l'IA au service d'assistance.",
       "ok": true,
-      "lastItem": "2026-12-04T14:54:03+00:00"
+      "lastItem": "2026-12-07T11:12:27+00:00"
     },
     {
       "id": "spiceworks-ia",
@@ -130,7 +130,7 @@
       "since": "2026-11-02",
       "why": "Forum de techniciens : comment ils utilisent l'IA dans leur travail de tous les jours.",
       "ok": true,
-      "lastItem": "2026-12-03T13:25:04+00:00"
+      "lastItem": "2026-12-07T14:42:32+00:00"
     },
     {
       "id": "glpi",
@@ -347,6 +347,62 @@
     }
   },
   "items": [
+    {
+      "id": "e05c8071bc1d",
+      "title": "Jonction au domaine hors ligne avec djoin : intégrer un PC Windows 11 à l’Active Directory",
+      "link": "https://www.it-connect.fr/djoin-jonction-domaine-active-directory-hors-ligne-windows/",
+      "source": "IT Connect",
+      "sourceId": "itconnect",
+      "kind": "Blog technique",
+      "date": "2026-12-07T17:00:00+00:00",
+      "themes": [
+        "acces"
+      ],
+      "excerpt": "Utilisez djoin.exe pour joindre un PC Windows 11 à un domaine Active Directory hors ligne, sans exposer de compte de jonction. Guide pas à pas et sécurité. Le post Jonction au domaine hors ligne avec djoin : intégrer…",
+      "text": "Utilisez djoin.exe pour joindre un PC Windows 11 à un domaine Active Directory hors ligne, sans exposer de compte de jonction. Guide pas à pas et sécurité. Le post Jonction au domaine hors ligne avec djoin : intégrer un PC Windows 11 à l’Active Directory a été publié sur IT-Connect ."
+    },
+    {
+      "id": "6c744bc32df2",
+      "title": "Gironde numérique : les pirates revendiquent le vol de milliers de docs et lancent des phishing",
+      "link": "https://www.zataz.com/gironde-numerique-les-pirates-revendiquent-le-vol-de-milliers-de-documents/",
+      "source": "Zataz",
+      "sourceId": "zataz",
+      "kind": "Actualité cyber",
+      "date": "2026-12-07T09:27:57+00:00",
+      "themes": [
+        "acces"
+      ],
+      "excerpt": "Gironde Numérique : des pirates revendiquent des centaines de milliers de données volées et exploitent les données pour du phishing.",
+      "text": "Gironde Numérique : des pirates revendiquent des centaines de milliers de données volées et exploitent les données pour du phishing."
+    },
+    {
+      "id": "4fa75b7a0edd",
+      "title": "Après l’alerte de la NSA, Let’s Encrypt veut proposer des certificats post-quantiques dès février 2027",
+      "link": "https://www.it-connect.fr/lets-encrypt-certificats-post-quantiques-mtc/",
+      "source": "IT Connect",
+      "sourceId": "itconnect",
+      "kind": "Blog technique",
+      "date": "2026-12-07T07:40:30+00:00",
+      "themes": [
+        "acces"
+      ],
+      "excerpt": "Let's Encrypt accélère sur le post-quantique : des certificats Merkle Tree (MTC) visés dès février 2027 et des clés RSA et ECDSA plus longues recommandées. Le post Après l’alerte de la NSA, Let’s Encrypt veut proposer…",
+      "text": "Let's Encrypt accélère sur le post-quantique : des certificats Merkle Tree (MTC) visés dès février 2027 et des clés RSA et ECDSA plus longues recommandées. Le post Après l’alerte de la NSA, Let’s Encrypt veut proposer des certificats post-quantiques dès février 2027 a été publié sur IT-Connect ."
+    },
+    {
+      "id": "b52f104e592b",
+      "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+      "source": "CERT-FR",
+      "sourceId": "certfr-alertes",
+      "kind": "Alertes",
+      "date": "2026-12-07T00:00:00+00:00",
+      "themes": [
+        "alerte"
+      ],
+      "excerpt": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une…",
+      "text": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique..."
+    },
     {
       "id": "a64b39f38b98",
       "title": "What's new in Microsoft Entra: December 2026",
