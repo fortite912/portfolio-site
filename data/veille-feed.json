@@ -1,6 +1,6 @@
 {
-  "collectedAt": "2026-12-07T17:23:40+00:00",
-  "lastAddedAt": "2026-12-07T17:23:40+00:00",
+  "collectedAt": "2026-12-08T16:58:58+00:00",
+  "lastAddedAt": "2026-12-08T16:58:58+00:00",
   "windowDays": 120,
   "sources": [
     {
@@ -32,7 +32,7 @@
       "since": "2026-09-23",
       "why": "Les avis officiels de l'État sur les failles : seuls ceux qui touchent mes sujets sont gardés.",
       "ok": true,
-      "lastItem": "2026-12-07T00:00:00+00:00"
+      "lastItem": "2026-12-08T00:00:00+00:00"
     },
     {
       "id": "itconnect",
@@ -46,7 +46,7 @@
       "since": "2026-09-23",
       "why": "Site français d'actualité et de tutoriels pour les administrateurs systèmes et réseaux.",
       "ok": true,
-      "lastItem": "2026-12-07T17:00:00+00:00"
+      "lastItem": "2026-12-08T12:26:00+00:00"
     },
     {
       "id": "zataz",
@@ -60,7 +60,7 @@
       "since": "2026-09-23",
       "why": "Actualité des piratages et des fuites de données, dont les vols de mots de passe.",
       "ok": true,
-      "lastItem": "2026-12-07T13:27:23+00:00"
+      "lastItem": "2026-12-08T09:15:09+00:00"
     },
     {
       "id": "cybermalveillance",
@@ -130,7 +130,7 @@
       "since": "2026-11-02",
       "why": "Forum de techniciens : comment ils utilisent l'IA dans leur travail de tous les jours.",
       "ok": true,
-      "lastItem": "2026-12-07T14:42:32+00:00"
+      "lastItem": "2026-12-08T16:24:29+00:00"
     },
     {
       "id": "glpi",
@@ -347,6 +347,20 @@
     }
   },
   "items": [
+    {
+      "id": "6828ad08edb6",
+      "title": "Microsoft Ignite 2026 : les agents IA débarquent sur les postes de travail Windows",
+      "link": "https://www.it-connect.fr/microsoft-ignite-2026-agents-ia-windows/",
+      "source": "IT Connect",
+      "sourceId": "itconnect",
+      "kind": "Blog technique",
+      "date": "2026-12-08T06:00:00+00:00",
+      "themes": [
+        "ia-support"
+      ],
+      "excerpt": "À Ignite 2026, Microsoft a détaillé comment isoler, identifier et surveiller les agents IA locaux sur Windows avec MXC, Agent 365, Intune et Defender. Le post Microsoft Ignite 2026 : les agents IA débarquent sur les…",
+      "text": "À Ignite 2026, Microsoft a détaillé comment isoler, identifier et surveiller les agents IA locaux sur Windows avec MXC, Agent 365, Intune et Defender. Le post Microsoft Ignite 2026 : les agents IA débarquent sur les postes de travail Windows a été publié sur IT-Connect ."
+    },
     {
       "id": "e05c8071bc1d",
       "title": "Jonction au domaine hors ligne avec djoin : intégrer un PC Windows 11 à l’Active Directory",
