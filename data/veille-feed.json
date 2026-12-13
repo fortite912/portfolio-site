@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-12T20:56:32+00:00",
+  "collectedAt": "2026-12-13T20:10:40+00:00",
   "lastAddedAt": "2026-12-11T22:13:36+00:00",
   "windowDays": 120,
   "sources": [
@@ -60,7 +60,7 @@
       "since": "2026-09-23",
       "why": "Actualité des piratages et des fuites de données, dont les vols de mots de passe.",
       "ok": true,
-      "lastItem": "2026-12-12T09:50:51+00:00"
+      "lastItem": "2026-12-13T07:32:24+00:00"
     },
     {
       "id": "cybermalveillance",
