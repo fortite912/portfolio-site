@@ -1,6 +1,6 @@
 {
-  "collectedAt": "2026-12-13T20:10:40+00:00",
-  "lastAddedAt": "2026-12-11T22:13:36+00:00",
+  "collectedAt": "2026-12-14T23:05:34+00:00",
+  "lastAddedAt": "2026-12-14T23:05:34+00:00",
   "windowDays": 120,
   "sources": [
     {
@@ -32,7 +32,7 @@
       "since": "2026-09-23",
       "why": "Les avis officiels de l'État sur les failles : seuls ceux qui touchent mes sujets sont gardés.",
       "ok": true,
-      "lastItem": "2026-12-11T00:00:00+00:00"
+      "lastItem": "2026-12-14T00:00:00+00:00"
     },
     {
       "id": "itconnect",
@@ -46,7 +46,7 @@
       "since": "2026-09-23",
       "why": "Site français d'actualité et de tutoriels pour les administrateurs systèmes et réseaux.",
       "ok": true,
-      "lastItem": "2026-12-11T16:45:00+00:00"
+      "lastItem": "2026-12-14T18:13:32+00:00"
     },
     {
       "id": "zataz",
@@ -60,7 +60,7 @@
       "since": "2026-09-23",
       "why": "Actualité des piratages et des fuites de données, dont les vols de mots de passe.",
       "ok": true,
-      "lastItem": "2026-12-13T07:32:24+00:00"
+      "lastItem": "2026-12-14T17:44:50+00:00"
     },
     {
       "id": "cybermalveillance",
@@ -102,7 +102,7 @@
       "since": "2026-11-02",
       "why": "Analyses d'attaques réelles contre les comptes des entreprises.",
       "ok": true,
-      "lastItem": "2026-12-12T03:20:24+00:00"
+      "lastItem": "2026-12-14T18:45:07+00:00"
     },
     {
       "id": "itsm-tools",
@@ -116,7 +116,7 @@
       "since": "2026-11-02",
       "why": "Site spécialisé dans le support informatique, qui publie souvent sur l'IA au service d'assistance.",
       "ok": true,
-      "lastItem": "2026-12-11T09:57:19+00:00"
+      "lastItem": "2026-12-14T11:59:34+00:00"
     },
     {
       "id": "spiceworks-ia",
@@ -130,7 +130,7 @@
       "since": "2026-11-02",
       "why": "Forum de techniciens : comment ils utilisent l'IA dans leur travail de tous les jours.",
       "ok": true,
-      "lastItem": "2026-12-10T13:07:31+00:00"
+      "lastItem": "2026-12-14T13:28:48+00:00"
     },
     {
       "id": "glpi",
@@ -348,6 +348,20 @@
   },
   "items": [
     {
+      "id": "c099f6245e71",
+      "title": "SoftSeal : une faille Microsoft 365 a permis d’envoyer des e-mails de phishing au nom de 101 marques",
+      "link": "https://www.it-connect.fr/softseal-faille-microsoft-365-phishing/",
+      "source": "IT Connect",
+      "sourceId": "itconnect",
+      "kind": "Blog technique",
+      "date": "2026-12-14T17:18:08+00:00",
+      "themes": [
+        "acces"
+      ],
+      "excerpt": "SoftSeal : une faille de Microsoft 365 a permis d'usurper 101 marques dans des e-mails de phishing validés par SPF et DMARC. Voici ce qu'il faut savoir. Le post SoftSeal : une faille Microsoft 365 a permis d’envoyer…",
+      "text": "SoftSeal : une faille de Microsoft 365 a permis d'usurper 101 marques dans des e-mails de phishing validés par SPF et DMARC. Voici ce qu'il faut savoir. Le post SoftSeal : une faille Microsoft 365 a permis d’envoyer des e-mails de phishing au nom de 101 marques a été publié sur IT-Connect ."
+    },
+    {
       "id": "3461a2fbc77e",
       "title": "Cloud Was the Foundation. AI Is the Payoff",
       "link": "https://itsm.tools/ai-readiness-omdia/",
@@ -442,8 +456,8 @@
       "themes": [
         "alerte"
       ],
-      "excerpt": "[Mise à jour du 11 décembre 2026] Le 10 décembre 2026, Microsoft a publié un avis de sécurité, hors bande, pour indiquer que la vulnérabilité CVE-2026-105519 est activement exploitée. Celle-ci affecte le serveur IIS…",
-      "text": "[Mise à jour du 11 décembre 2026] Le 10 décembre 2026, Microsoft a publié un avis de sécurité, hors bande, pour indiquer que la vulnérabilité CVE-2026-105519 est activement exploitée. Celle-ci affecte le serveur IIS sur Windows et permet à un attaquant non authentifié de contourner des..."
+      "excerpt": "[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est obligatoire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519…",
+      "text": "[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est obligatoire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519 [3]. **[Mise à jour du 11 décembre 2026]** Le 10 décembre 2026, Microsoft a..."
     },
     {
       "id": "8cbad904ded4",
