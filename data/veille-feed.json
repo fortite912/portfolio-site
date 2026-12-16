@@ -1,6 +1,6 @@
 {
-  "collectedAt": "2026-12-14T23:05:34+00:00",
-  "lastAddedAt": "2026-12-14T23:05:34+00:00",
+  "collectedAt": "2026-12-16T01:26:25+00:00",
+  "lastAddedAt": "2026-12-16T01:26:25+00:00",
   "windowDays": 120,
   "sources": [
     {
@@ -46,7 +46,7 @@
       "since": "2026-09-23",
       "why": "Site français d'actualité et de tutoriels pour les administrateurs systèmes et réseaux.",
       "ok": true,
-      "lastItem": "2026-12-14T18:13:32+00:00"
+      "lastItem": "2026-12-15T16:00:00+00:00"
     },
     {
       "id": "zataz",
@@ -60,7 +60,7 @@
       "since": "2026-09-23",
       "why": "Actualité des piratages et des fuites de données, dont les vols de mots de passe.",
       "ok": true,
-      "lastItem": "2026-12-14T17:44:50+00:00"
+      "lastItem": "2026-12-15T15:00:04+00:00"
     },
     {
       "id": "cybermalveillance",
@@ -88,7 +88,7 @@
       "since": "2026-11-02",
       "why": "Les nouveautés de Microsoft sur la connexion des utilisateurs et la double authentification.",
       "ok": true,
-      "lastItem": "2026-12-09T21:27:12+00:00"
+      "lastItem": "2026-12-15T17:19:58+00:00"
     },
     {
       "id": "ms-security",
@@ -102,7 +102,7 @@
       "since": "2026-11-02",
       "why": "Analyses d'attaques réelles contre les comptes des entreprises.",
       "ok": true,
-      "lastItem": "2026-12-14T18:45:07+00:00"
+      "lastItem": "2026-12-15T19:15:00+00:00"
     },
     {
       "id": "itsm-tools",
@@ -116,7 +116,7 @@
       "since": "2026-11-02",
       "why": "Site spécialisé dans le support informatique, qui publie souvent sur l'IA au service d'assistance.",
       "ok": true,
-      "lastItem": "2026-12-14T11:59:34+00:00"
+      "lastItem": "2026-12-15T09:14:54+00:00"
     },
     {
       "id": "spiceworks-ia",
@@ -130,7 +130,7 @@
       "since": "2026-11-02",
       "why": "Forum de techniciens : comment ils utilisent l'IA dans leur travail de tous les jours.",
       "ok": true,
-      "lastItem": "2026-12-14T13:28:48+00:00"
+      "lastItem": "2026-12-15T12:20:04+00:00"
     },
     {
       "id": "glpi",
@@ -347,6 +347,34 @@
     }
   },
   "items": [
+    {
+      "id": "18e7fa9c6da3",
+      "title": "What's new in Microsoft Entra PIM: just-in-time access for the teams around you",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-pim-just-in-time-access-for-the/ba-p/4582060",
+      "source": "Microsoft Entra",
+      "sourceId": "ms-entra",
+      "kind": "Blog éditeur",
+      "date": "2026-12-15T17:19:58+00:00",
+      "themes": [
+        "acces"
+      ],
+      "excerpt": "As organizations accelerate cloud and AI adoption, controlling privileged access securely, without slowing work, is a top priority. Microsoft Entra Privileged Identity Management (PIM) helps teams do both, providing…",
+      "text": "As organizations accelerate cloud and AI adoption, controlling privileged access securely, without slowing work, is a top priority. Microsoft Entra Privileged Identity Management (PIM) helps teams do both, providing time-bound, just-in-time permissions so elevated access is available only when the job requires it. PIM isn't just for the admins who manage Microsoft Entra ID and Microsoft 365. The teams around you need privileged access, too: for example, developers on production virtual machines (VMs), employees with sensitive roles in their apps, and even AI agents. Today, we're excited to share several new PIM capabilities in public preview, plus the general availability of PIM custom extensions. Together, they bring just-in-time access to your teams, helping them improve security while simplifying their work. Preview capabilities are subject to change. See the linked Microsoft Learn documentation for current availability, prerequisites, and licensing information for each capability. Help your Azure teams improve security and simplify operations Teams running Azure workloads want to move fast, whether it's an operator fixing a production VM or an AI agent deploying resources. With several new features in preview, here's how PIM helps them do it securely. Sign in to Azure and Arc-connected VMs with Microsoft Entra ID, just in time Secure server access is a core capability that organizations expect from privileged access management, and it's now available in preview in PIM.…"
+    },
+    {
+      "id": "c68a55115cc1",
+      "title": "Synology DP340 : comment sauvegarder Proxmox VE avec ActiveProtect ?",
+      "link": "https://www.it-connect.fr/synology-dp340-sauvegarde-proxmox-ve-activeprotect/",
+      "source": "IT Connect",
+      "sourceId": "itconnect",
+      "kind": "Blog technique",
+      "date": "2026-12-15T16:00:00+00:00",
+      "themes": [
+        "acces"
+      ],
+      "excerpt": "Sauvegarde Proxmox VE avec l'appliance Synology DP340 : préparation de l'hôte, compte de service, ajout dans ActiveProtect, première sauvegarde et limites. Le post Synology DP340 : comment sauvegarder Proxmox VE avec…",
+      "text": "Sauvegarde Proxmox VE avec l'appliance Synology DP340 : préparation de l'hôte, compte de service, ajout dans ActiveProtect, première sauvegarde et limites. Le post Synology DP340 : comment sauvegarder Proxmox VE avec ActiveProtect ? a été publié sur IT-Connect ."
+    },
     {
       "id": "c099f6245e71",
       "title": "SoftSeal : une faille Microsoft 365 a permis d’envoyer des e-mails de phishing au nom de 101 marques",
