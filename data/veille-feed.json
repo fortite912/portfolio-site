@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-16T01:26:25+00:00",
+  "collectedAt": "2026-12-16T16:11:54+00:00",
   "lastAddedAt": "2026-12-16T01:26:25+00:00",
   "windowDays": 120,
   "sources": [
@@ -32,7 +32,7 @@
       "since": "2026-09-23",
       "why": "Les avis officiels de l'État sur les failles : seuls ceux qui touchent mes sujets sont gardés.",
       "ok": true,
-      "lastItem": "2026-12-14T00:00:00+00:00"
+      "lastItem": "2026-12-15T00:00:00+00:00"
     },
     {
       "id": "itconnect",
@@ -46,7 +46,7 @@
       "since": "2026-09-23",
       "why": "Site français d'actualité et de tutoriels pour les administrateurs systèmes et réseaux.",
       "ok": true,
-      "lastItem": "2026-12-15T16:00:00+00:00"
+      "lastItem": "2026-12-16T16:00:00+00:00"
     },
     {
       "id": "zataz",
@@ -116,7 +116,7 @@
       "since": "2026-11-02",
       "why": "Site spécialisé dans le support informatique, qui publie souvent sur l'IA au service d'assistance.",
       "ok": true,
-      "lastItem": "2026-12-15T09:14:54+00:00"
+      "lastItem": "2026-12-16T10:17:07+00:00"
     },
     {
       "id": "spiceworks-ia",
@@ -130,7 +130,7 @@
       "since": "2026-11-02",
       "why": "Forum de techniciens : comment ils utilisent l'IA dans leur travail de tous les jours.",
       "ok": true,
-      "lastItem": "2026-12-15T12:20:04+00:00"
+      "lastItem": "2026-12-16T12:22:26+00:00"
     },
     {
       "id": "glpi",
@@ -484,8 +484,8 @@
       "themes": [
         "alerte"
       ],
-      "excerpt": "[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est obligatoire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519…",
-      "text": "[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est obligatoire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519 [3]. **[Mise à jour du 11 décembre 2026]** Le 10 décembre 2026, Microsoft a..."
+      "excerpt": "[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est nécessaire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519…",
+      "text": "[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est nécessaire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519 [3]. **[Mise à jour du 11 décembre 2026]** Le 10 décembre 2026, Microsoft a publié..."
     },
     {
       "id": "8cbad904ded4",
