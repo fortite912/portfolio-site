@@ -1,6 +1,6 @@
 {
-  "collectedAt": "2026-12-19T10:55:17+00:00",
-  "lastAddedAt": "2026-12-19T10:55:17+00:00",
+  "collectedAt": "2026-12-20T10:59:29+00:00",
+  "lastAddedAt": "2026-12-20T10:59:29+00:00",
   "windowDays": 120,
   "sources": [
     {
@@ -60,7 +60,7 @@
       "since": "2026-09-23",
       "why": "Actualité des piratages et des fuites de données, dont les vols de mots de passe.",
       "ok": true,
-      "lastItem": "2026-12-18T15:25:28+00:00"
+      "lastItem": "2026-12-20T09:28:51+00:00"
     },
     {
       "id": "cybermalveillance",
@@ -348,6 +348,20 @@
   },
   "items": [
     {
+      "id": "27418af96a01",
+      "title": "Leboncoin : pourquoi changer votre mot de passe ?",
+      "link": "https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/",
+      "source": "Zataz",
+      "sourceId": "zataz",
+      "kind": "Actualité cyber",
+      "date": "2026-12-20T09:17:55+00:00",
+      "themes": [
+        "acces"
+      ],
+      "excerpt": "ZATAZ découvre une annonce cybercriminelle ciblant les utilisateurs de Leboncoin. Voici comment sécuriser votre compte. Cet article Leboncoin : pourquoi changer votre mot de passe ? est apparu en premier sur ZATAZ.COM .",
+      "text": "ZATAZ découvre une annonce cybercriminelle ciblant les utilisateurs de Leboncoin. Voici comment sécuriser votre compte. Cet article Leboncoin : pourquoi changer votre mot de passe ? est apparu en premier sur ZATAZ.COM ."
+    },
+    {
       "id": "8f759fb6d3b9",
       "title": "Holiday how-to, Part 1: Cut access sprawl by automating least privilege with Microsoft Entra Suite",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-1-cut-access-sprawl-by-automating-least/ba-p/4581978",
@@ -416,7 +430,7 @@
         "acces"
       ],
       "excerpt": "Rose de Fremery’s first piece warns that cyber insurers are scrutinizing security measures more closely. Gaps like missing MFA, EDR, or tested backups—and overlooked AI or systemic-risk exclusions—could jeopardize a…",
-      "text": "Rose de Fremery’s first piece warns that cyber insurers are scrutinizing security measures more closely. Gaps like missing MFA, EDR, or tested backups—and overlooked AI or systemic-risk exclusions—could jeopardize a claim. Review your setup and ask your broker tough questions before renewal. Her second piece weighs renting against buying your next PC . With hardware prices climbing, Windows 365 cloud PCs may suit short-term contractors, while buying laptops is still more cost-effective for full-time staff over four years. That’s all for today. We’ll be back tomorrow with more insights. 8 posts - 5 participants Read full topic"
+      "text": "Rose de Fremery’s first piece warns that cyber insurers are scrutinizing security measures more closely. Gaps like missing MFA, EDR, or tested backups—and overlooked AI or systemic-risk exclusions—could jeopardize a claim. Review your setup and ask your broker tough questions before renewal. Her second piece weighs renting against buying your next PC . With hardware prices climbing, Windows 365 cloud PCs may suit short-term contractors, while buying laptops is still more cost-effective for full-time staff over four years. That’s all for today. We’ll be back tomorrow with more insights. 9 posts - 5 participants Read full topic"
     },
     {
       "id": "348974822797",
