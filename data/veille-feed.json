@@ -1,6 +1,6 @@
 {
-  "collectedAt": "2026-12-20T10:59:29+00:00",
-  "lastAddedAt": "2026-12-20T10:59:29+00:00",
+  "collectedAt": "2026-12-21T13:23:47+00:00",
+  "lastAddedAt": "2026-12-21T13:23:47+00:00",
   "windowDays": 120,
   "sources": [
     {
@@ -88,7 +88,7 @@
       "since": "2026-11-02",
       "why": "Les nouveautés de Microsoft sur la connexion des utilisateurs et la double authentification.",
       "ok": true,
-      "lastItem": "2026-12-18T16:00:00+00:00"
+      "lastItem": "2026-12-19T21:07:20+00:00"
     },
     {
       "id": "ms-security",
@@ -130,7 +130,7 @@
       "since": "2026-11-02",
       "why": "Forum de techniciens : comment ils utilisent l'IA dans leur travail de tous les jours.",
       "ok": true,
-      "lastItem": "2026-12-18T21:58:13+00:00"
+      "lastItem": "2026-12-21T12:20:50+00:00"
     },
     {
       "id": "glpi",
@@ -348,6 +348,20 @@
   },
   "items": [
     {
+      "id": "1813db9c99ce",
+      "title": "Today's articles: 2026 IT year in a review and IT workplace engineering manager",
+      "link": "https://community.spiceworks.com/t/todays-articles-2026-it-year-in-a-review-and-it-workplace-engineering-manager/1261133",
+      "source": "Spiceworks",
+      "sourceId": "spiceworks-ia",
+      "kind": "Communauté — IA",
+      "date": "2026-12-21T12:20:50+00:00",
+      "themes": [
+        "acces"
+      ],
+      "excerpt": "First, Denis Tom shares 2026’s IT wake-up call and a guide to surviving 2027. This year showed that cloud services can fail, hardware costs can climb, conflict can threaten data centers, and AI can heighten security…",
+      "text": "First, Denis Tom shares 2026’s IT wake-up call and a guide to surviving 2027. This year showed that cloud services can fail, hardware costs can climb, conflict can threaten data centers, and AI can heighten security risks. To prepare, keep offline playbooks and backup admin access, buy hardware early, and strengthen MFA and AI-agent controls. Next, David Weldon returns with an IT job watch on workplace engineering managers . These leaders oversee the everyday technology employees depend on, from laptops and Slack to AI rollouts. Demand is growing for professionals who can automate, code, and govern AI responsibly, with salaries of $170,000–$230,000 and paths to CIO or Head of IT roles. That’s all for today. We hope you had an enjoyable, restful weekend, and we’ll be back tomorrow with more insights. 1 post - 1 participant Read full topic"
+    },
+    {
       "id": "27418af96a01",
       "title": "Leboncoin : pourquoi changer votre mot de passe ?",
       "link": "https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/",
@@ -360,6 +374,20 @@
       ],
       "excerpt": "ZATAZ découvre une annonce cybercriminelle ciblant les utilisateurs de Leboncoin. Voici comment sécuriser votre compte. Cet article Leboncoin : pourquoi changer votre mot de passe ? est apparu en premier sur ZATAZ.COM .",
       "text": "ZATAZ découvre une annonce cybercriminelle ciblant les utilisateurs de Leboncoin. Voici comment sécuriser votre compte. Cet article Leboncoin : pourquoi changer votre mot de passe ? est apparu en premier sur ZATAZ.COM ."
+    },
+    {
+      "id": "0772f4091ca8",
+      "title": "External ID unveils new, advanced branding and visual customizations for hosted authentication flows",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/external-id-unveils-new-advanced-branding-and-visual/ba-p/4581492",
+      "source": "Microsoft Entra",
+      "sourceId": "ms-entra",
+      "kind": "Blog éditeur",
+      "date": "2026-12-19T21:07:20+00:00",
+      "themes": [
+        "acces"
+      ],
+      "excerpt": "Sign-in is a moment that shapes how users see your brand. From the first account creation to every return visit, make it an experience that builds confidence, keeps users engaged, and feels unmistakably yours.…",
+      "text": "Sign-in is a moment that shapes how users see your brand. From the first account creation to every return visit, make it an experience that builds confidence, keeps users engaged, and feels unmistakably yours. Microsoft Entra External ID’s modern design system, flexible styling, and custom HTML/JS let you make authentication your own. We're excited to introduce richer customization capabilities for hosted authentication flows in Microsoft Entra External ID, now in public preview. At the foundation is a new and modular design system built using Microsoft's modernized Fluent design language. More than a visual refresh, it gives you a cohesive design foundation to build on and tailor to your brand, with light and dark mode support, a rich spectrum of styling options, and the ability to bring your sign-in page to life with your own HTML and JavaScript -- with Microsoft's secure authentication protections at the core. Your brand, your level of customization This public preview introduces a new set of complementary, progressive customization capabilities, all supported by a modern, guided admin experience: A new modular design foundation for authentication : Start polished with Microsoft's modern design system, featuring clearer guidance, familiar controls, and light and dark modes. Build on that foundation with your background, logos, and custom text using built-in branding properties. Basic styling : Carry your brand color across the experience in minutes, without styling each…"
     },
     {
       "id": "8f759fb6d3b9",
@@ -390,20 +418,6 @@
       "text": "Attackers no longer waste time on zero-day exploits to break through the network perimeter. They log in with real credentials, obtained by talking an IT service desk technician into a reset. Fred Astfedlt draws on the Phoenix 2026 Threat Report to explain why knowledge-based verification fails against vishing, and sets out five steps to protect the IT service desk, from FIDO2 keys to a SOC."
     },
     {
-      "id": "0772f4091ca8",
-      "title": "External ID unveils new, advanced branding and visual customizations for hosted authentication flows",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-entra-blog/external-id-unveils-new-advanced-branding-and-visual/ba-p/4581492",
-      "source": "Microsoft Entra",
-      "sourceId": "ms-entra",
-      "kind": "Blog éditeur",
-      "date": "2026-12-18T00:50:42+00:00",
-      "themes": [
-        "acces"
-      ],
-      "excerpt": "Sign-in is a moment that shapes how users see your brand. From the first account creation to every return visit, make it an experience that builds confidence, keeps users engaged, and feels unmistakably yours.…",
-      "text": "Sign-in is a moment that shapes how users see your brand. From the first account creation to every return visit, make it an experience that builds confidence, keeps users engaged, and feels unmistakably yours. Microsoft Entra External ID’s modern design system, flexible styling, and custom HTML/JS let you make authentication your own. We're excited to introduce richer customization capabilities for hosted authentication flows in Microsoft Entra External ID, now in public preview. At the foundation is a new and modular design system built using Microsoft's modernized Fluent design language. More than a visual refresh, it gives you a cohesive design foundation to build on and tailor to your brand, with light and dark mode support, a rich spectrum of styling options, and the ability to bring your sign-in page to life with your own HTML and JavaScript -- with Microsoft's secure authentication protections at the core. Your brand, your level of customization This public preview introduces a new set of complementary, progressive customization capabilities, all supported by a modern, guided admin experience: A new modular design foundation for authentication : Start polished with Microsoft's modern design system, featuring clearer guidance, familiar controls, and light and dark modes. Build on that foundation with your background, logos, and custom text using built-in branding properties. Basic styling : Carry your brand color across the experience in minutes, without styling each…"
-    },
-    {
       "id": "5e2ac0163799",
       "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
@@ -430,7 +444,7 @@
         "acces"
       ],
       "excerpt": "Rose de Fremery’s first piece warns that cyber insurers are scrutinizing security measures more closely. Gaps like missing MFA, EDR, or tested backups—and overlooked AI or systemic-risk exclusions—could jeopardize a…",
-      "text": "Rose de Fremery’s first piece warns that cyber insurers are scrutinizing security measures more closely. Gaps like missing MFA, EDR, or tested backups—and overlooked AI or systemic-risk exclusions—could jeopardize a claim. Review your setup and ask your broker tough questions before renewal. Her second piece weighs renting against buying your next PC . With hardware prices climbing, Windows 365 cloud PCs may suit short-term contractors, while buying laptops is still more cost-effective for full-time staff over four years. That’s all for today. We’ll be back tomorrow with more insights. 9 posts - 5 participants Read full topic"
+      "text": "Rose de Fremery’s first piece warns that cyber insurers are scrutinizing security measures more closely. Gaps like missing MFA, EDR, or tested backups—and overlooked AI or systemic-risk exclusions—could jeopardize a claim. Review your setup and ask your broker tough questions before renewal. Her second piece weighs renting against buying your next PC . With hardware prices climbing, Windows 365 cloud PCs may suit short-term contractors, while buying laptops is still more cost-effective for full-time staff over four years. That’s all for today. We’ll be back tomorrow with more insights. 10 posts - 5 participants Read full topic"
     },
     {
       "id": "348974822797",
