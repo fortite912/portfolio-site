@@ -1,6 +1,6 @@
 {
-  "collectedAt": "2026-12-24T12:41:52+00:00",
-  "lastAddedAt": "2026-12-24T12:41:52+00:00",
+  "collectedAt": "2026-12-25T12:28:53+00:00",
+  "lastAddedAt": "2026-12-25T12:28:53+00:00",
   "windowDays": 120,
   "sources": [
     {
@@ -18,7 +18,7 @@
         "alerte"
       ],
       "ok": true,
-      "lastItem": "2026-12-18T00:00:00+00:00"
+      "lastItem": "2026-12-24T00:00:00+00:00"
     },
     {
       "id": "certfr-avis",
@@ -32,7 +32,7 @@
       "since": "2026-09-23",
       "why": "Les avis officiels de l'État sur les failles : seuls ceux qui touchent mes sujets sont gardés.",
       "ok": true,
-      "lastItem": "2026-12-23T00:00:00+00:00"
+      "lastItem": "2026-12-24T00:00:00+00:00"
     },
     {
       "id": "itconnect",
@@ -60,7 +60,7 @@
       "since": "2026-09-23",
       "why": "Actualité des piratages et des fuites de données, dont les vols de mots de passe.",
       "ok": true,
-      "lastItem": "2026-12-22T00:07:00+00:00"
+      "lastItem": "2026-12-24T16:33:58+00:00"
     },
     {
       "id": "cybermalveillance",
@@ -129,8 +129,8 @@
       "site": "https://community.spiceworks.com/tag/artificial-intelligence",
       "since": "2026-11-02",
       "why": "Forum de techniciens : comment ils utilisent l'IA dans leur travail de tous les jours.",
-      "ok": true,
-      "lastItem": "2026-12-23T19:17:54+00:00"
+      "ok": false,
+      "error": "HTTPError"
     },
     {
       "id": "glpi",
@@ -360,6 +360,20 @@
       ],
       "excerpt": "AI agents now read the knowledge base so employees don't have to, which fixes the problem of nobody reading it and makes the problem of nobody updating it worse. Ran Ribenzaft of Harmony explains why knowledge goes…",
       "text": "AI agents now read the knowledge base so employees don't have to, which fixes the problem of nobody reading it and makes the problem of nobody updating it worse. Ran Ribenzaft of Harmony explains why knowledge goes stale and sets out five ways to make freshness a by-product of daily service desk work, with four measures to track, so updates take minutes instead of another annual clean-up project."
+    },
+    {
+      "id": "b1d3562eea9c",
+      "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+      "source": "CERT-FR",
+      "sourceId": "certfr-alertes",
+      "kind": "Alertes",
+      "date": "2026-12-24T00:00:00+00:00",
+      "themes": [
+        "alerte"
+      ],
+      "excerpt": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails…",
+      "text": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails techniques des vulnérabilités correspondantes seront publiés avec cette mise à..."
     },
     {
       "id": "92b1c9d225ff",
