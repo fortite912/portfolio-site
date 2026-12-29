@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-28T14:41:20+00:00",
+  "collectedAt": "2026-12-29T13:49:01+00:00",
   "lastAddedAt": "2026-12-28T14:41:20+00:00",
   "windowDays": 120,
   "sources": [
@@ -32,7 +32,7 @@
       "since": "2026-09-23",
       "why": "Les avis officiels de l'État sur les failles : seuls ceux qui touchent mes sujets sont gardés.",
       "ok": true,
-      "lastItem": "2026-12-24T00:00:00+00:00"
+      "lastItem": "2026-12-28T00:00:00+00:00"
     },
     {
       "id": "itconnect",
@@ -46,7 +46,7 @@
       "since": "2026-09-23",
       "why": "Site français d'actualité et de tutoriels pour les administrateurs systèmes et réseaux.",
       "ok": true,
-      "lastItem": "2026-12-28T10:00:00+00:00"
+      "lastItem": "2026-12-29T08:00:00+00:00"
     },
     {
       "id": "zataz",
@@ -59,8 +59,8 @@
       "site": "https://www.zataz.com/",
       "since": "2026-09-23",
       "why": "Actualité des piratages et des fuites de données, dont les vols de mots de passe.",
-      "ok": true,
-      "lastItem": "2026-12-24T16:33:58+00:00"
+      "ok": false,
+      "error": "HTTPError"
     },
     {
       "id": "cybermalveillance",
@@ -116,7 +116,7 @@
       "since": "2026-11-02",
       "why": "Site spécialisé dans le support informatique, qui publie souvent sur l'IA au service d'assistance.",
       "ok": true,
-      "lastItem": "2026-12-24T10:15:22+00:00"
+      "lastItem": "2026-12-29T10:56:53+00:00"
     },
     {
       "id": "spiceworks-ia",
