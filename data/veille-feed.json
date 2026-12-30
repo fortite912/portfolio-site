@@ -1,6 +1,6 @@
 {
-  "collectedAt": "2026-12-29T13:49:01+00:00",
-  "lastAddedAt": "2026-12-28T14:41:20+00:00",
+  "collectedAt": "2026-12-30T13:00:14+00:00",
+  "lastAddedAt": "2026-12-30T13:00:14+00:00",
   "windowDays": 120,
   "sources": [
     {
@@ -32,7 +32,7 @@
       "since": "2026-09-23",
       "why": "Les avis officiels de l'État sur les failles : seuls ceux qui touchent mes sujets sont gardés.",
       "ok": true,
-      "lastItem": "2026-12-28T00:00:00+00:00"
+      "lastItem": "2026-12-30T00:00:00+00:00"
     },
     {
       "id": "itconnect",
@@ -46,7 +46,7 @@
       "since": "2026-09-23",
       "why": "Site français d'actualité et de tutoriels pour les administrateurs systèmes et réseaux.",
       "ok": true,
-      "lastItem": "2026-12-29T08:00:00+00:00"
+      "lastItem": "2026-12-30T07:30:00+00:00"
     },
     {
       "id": "zataz",
@@ -59,8 +59,8 @@
       "site": "https://www.zataz.com/",
       "since": "2026-09-23",
       "why": "Actualité des piratages et des fuites de données, dont les vols de mots de passe.",
-      "ok": false,
-      "error": "HTTPError"
+      "ok": true,
+      "lastItem": "2026-12-30T07:33:44+00:00"
     },
     {
       "id": "cybermalveillance",
@@ -87,8 +87,8 @@
       "site": "https://techcommunity.microsoft.com/category/microsoft-security/blog/microsoft-entra-blog",
       "since": "2026-11-02",
       "why": "Les nouveautés de Microsoft sur la connexion des utilisateurs et la double authentification.",
-      "ok": true,
-      "lastItem": "2026-12-21T23:13:23+00:00"
+      "ok": false,
+      "error": "ParseError"
     },
     {
       "id": "ms-security",
@@ -116,7 +116,7 @@
       "since": "2026-11-02",
       "why": "Site spécialisé dans le support informatique, qui publie souvent sur l'IA au service d'assistance.",
       "ok": true,
-      "lastItem": "2026-12-29T10:56:53+00:00"
+      "lastItem": "2026-12-30T10:41:03+00:00"
     },
     {
       "id": "spiceworks-ia",
@@ -130,7 +130,7 @@
       "since": "2026-11-02",
       "why": "Forum de techniciens : comment ils utilisent l'IA dans leur travail de tous les jours.",
       "ok": true,
-      "lastItem": "2026-12-28T11:15:51+00:00"
+      "lastItem": "2026-12-29T19:45:10+00:00"
     },
     {
       "id": "glpi",
@@ -348,6 +348,48 @@
   },
   "items": [
     {
+      "id": "b8949868525f",
+      "title": "ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers",
+      "link": "https://www.it-connect.fr/artex-infostealers-mots-de-passe-voles/",
+      "source": "IT Connect",
+      "sourceId": "itconnect",
+      "kind": "Blog technique",
+      "date": "2026-12-30T06:00:00+00:00",
+      "themes": [
+        "acces"
+      ],
+      "excerpt": "Des agents IA ont reçu 181 899 identifiants à tester, en partie volés par des infostealers. Certains fonctionnaient encore : voici ce qu'il faut savoir. Le post ARTEX : des agents IA testent en masse les mots de passe…",
+      "text": "Des agents IA ont reçu 181 899 identifiants à tester, en partie volés par des infostealers. Certains fonctionnaient encore : voici ce qu'il faut savoir. Le post ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers a été publié sur IT-Connect ."
+    },
+    {
+      "id": "087b0b5668f2",
+      "title": "GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020",
+      "link": "https://www.it-connect.fr/glpi-failles-exploitees-cisa-cve-2026-52728/",
+      "source": "IT Connect",
+      "sourceId": "itconnect",
+      "kind": "Blog technique",
+      "date": "2026-12-29T20:48:00+00:00",
+      "themes": [
+        "outils"
+      ],
+      "excerpt": "La CISA alerte sur deux failles GLPI exploitées par des pirates, dont une dans le plugin GenericObject. Versions à installer : voici ce qu'il faut savoir. Le post GLPI : la CISA alerte sur deux failles exploitées, dont…",
+      "text": "La CISA alerte sur deux failles GLPI exploitées par des pirates, dont une dans le plugin GenericObject. Versions à installer : voici ce qu'il faut savoir. Le post GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020 a été publié sur IT-Connect ."
+    },
+    {
+      "id": "15c4a34c9416",
+      "title": "France Alumni victime d’un vol de données personnelles",
+      "link": "https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/",
+      "source": "Zataz",
+      "sourceId": "zataz",
+      "kind": "Actualité cyber",
+      "date": "2026-12-29T18:29:52+00:00",
+      "themes": [
+        "acces"
+      ],
+      "excerpt": "France Alumni victime d’une cyberattaque : des données personnelles et des mots de passe ont été compromis. Cet article France Alumni victime d’un vol de données personnelles est apparu en premier sur ZATAZ.COM .",
+      "text": "France Alumni victime d’une cyberattaque : des données personnelles et des mots de passe ont été compromis. Cet article France Alumni victime d’un vol de données personnelles est apparu en premier sur ZATAZ.COM ."
+    },
+    {
       "id": "7e9a85a78e8a",
       "title": "Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion",
       "link": "https://www.it-connect.fr/faille-critique-adminer-6-3-4/",
@@ -405,7 +447,7 @@
     },
     {
       "id": "b1d3562eea9c",
-      "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+      "title": "[Màj] Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
       "source": "CERT-FR",
       "sourceId": "certfr-alertes",
@@ -414,8 +456,8 @@
       "themes": [
         "alerte"
       ],
-      "excerpt": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails…",
-      "text": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails techniques des vulnérabilités correspondantes seront publiés avec cette mise à..."
+      "excerpt": "**[Mise à jour du 29 décembre 2026]** Le 29 décembre 2026, PaperCut a annoncé la disponibilité des versions correctives. L'éditeur a publié un bulletin de sécurité dans lequel il mentionne les étapes pour effectuer la…",
+      "text": "**[Mise à jour du 29 décembre 2026]** Le 29 décembre 2026, PaperCut a annoncé la disponibilité des versions correctives. L'éditeur a publié un bulletin de sécurité dans lequel il mentionne les étapes pour effectuer la mise à jour, les identifiants et le descriptif des vulnérabilités corrigées..."
     },
     {
       "id": "92b1c9d225ff",
