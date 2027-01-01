@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-31T13:20:46+00:00",
+  "collectedAt": "2027-01-01T13:51:53+00:00",
   "lastAddedAt": "2026-12-31T13:20:46+00:00",
   "windowDays": 120,
   "sources": [
@@ -46,7 +46,7 @@
       "since": "2026-09-23",
       "why": "Site français d'actualité et de tutoriels pour les administrateurs systèmes et réseaux.",
       "ok": true,
-      "lastItem": "2026-12-31T09:00:00+00:00"
+      "lastItem": "2026-12-31T23:00:28+00:00"
     },
     {
       "id": "zataz",
@@ -102,7 +102,7 @@
       "since": "2026-11-02",
       "why": "Analyses d'attaques réelles contre les comptes des entreprises.",
       "ok": true,
-      "lastItem": "2026-12-30T21:00:00+00:00"
+      "lastItem": "2026-12-31T20:00:00+00:00"
     },
     {
       "id": "itsm-tools",
@@ -116,7 +116,7 @@
       "since": "2026-11-02",
       "why": "Site spécialisé dans le support informatique, qui publie souvent sur l'IA au service d'assistance.",
       "ok": true,
-      "lastItem": "2026-12-30T10:41:03+00:00"
+      "lastItem": "2026-12-31T17:22:05+00:00"
     },
     {
       "id": "spiceworks-ia",
@@ -484,8 +484,8 @@
       "themes": [
         "alerte"
       ],
-      "excerpt": "**[Mise à jour du 29 décembre 2026]** Le 29 décembre 2026, PaperCut a annoncé la disponibilité des versions correctives. L'éditeur a publié un bulletin de sécurité dans lequel il mentionne les étapes pour effectuer la…",
-      "text": "**[Mise à jour du 29 décembre 2026]** Le 29 décembre 2026, PaperCut a annoncé la disponibilité des versions correctives. L'éditeur a publié un bulletin de sécurité dans lequel il mentionne les étapes pour effectuer la mise à jour, les identifiants et le descriptif des vulnérabilités corrigées..."
+      "excerpt": "**[Mise à jour du 31 décembre 2026]** L'éditeur a effectué plusieurs mises à jour de son avis, notamment pour indiquer que : * la branche 24, pourtant encore activement maintenue, ne recevra pas de correctif pour les…",
+      "text": "**[Mise à jour du 31 décembre 2026]** L'éditeur a effectué plusieurs mises à jour de son avis, notamment pour indiquer que : * la branche 24, pourtant encore activement maintenue, ne recevra pas de correctif pour les vulnérabilités citées à cause d'incompatibilités dans des bibliothèques tierces..."
     },
     {
       "id": "92b1c9d225ff",
